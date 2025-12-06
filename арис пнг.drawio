@@ -1,0 +1,211 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/24.7.17 Chrome/128.0.6613.36 Electron/32.0.1 Safari/537.36" version="24.7.17">
+  <diagram name="Страница — 1" id="LFfGuJw4XpeYv-kB31N3">
+    <mxGraphModel dx="3440" dy="3667" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Jbu84xSq9hbeytCGictv-1" value="распознать параметры задачи (дата, время, длительность, тип задачи)" style="html=1;outlineConnect=0;whiteSpace=wrap;fillColor=#AFFFAF;shape=mxgraph.archimate3.application;appType=proc;archiType=rounded;" vertex="1" parent="1">
+          <mxGeometry x="30" y="160" width="150" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="Jbu84xSq9hbeytCGictv-3" value="пользователь вводит текст задачи в чат" style="html=1;outlineConnect=0;whiteSpace=wrap;fillColor=#EBEBEB;shape=mxgraph.archimate3.application;appType=event;archiType=rounded" vertex="1" parent="1">
+          <mxGeometry x="30" y="40" width="150" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="Jbu84xSq9hbeytCGictv-5" value="NLP-модуль" style="html=1;outlineConnect=0;whiteSpace=wrap;fillColor=#99ffff;shape=mxgraph.archimate3.application;appType=comp;archiType=square;" vertex="1" parent="1">
+          <mxGeometry x="210" y="157.5" width="150" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Jbu84xSq9hbeytCGictv-7" value="" style="points=[[0.25,0.25,0],[0.5,0,0],[0.75,0.25,0],[1,0.5,0],[0.75,0.75,0],[0.5,1,0],[0.25,0.75,0],[0,0.5,0]];shape=mxgraph.bpmn.gateway2;html=1;verticalLabelPosition=bottom;labelBackgroundColor=#ffffff;verticalAlign=top;align=center;perimeter=rhombusPerimeter;outlineConnect=0;outline=none;symbol=none;gwType=exclusive;" vertex="1" parent="1">
+          <mxGeometry x="80" y="320" width="50" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="Jbu84xSq9hbeytCGictv-54" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="Jbu84xSq9hbeytCGictv-8" target="Jbu84xSq9hbeytCGictv-28">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Jbu84xSq9hbeytCGictv-55" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="Jbu84xSq9hbeytCGictv-8" target="Jbu84xSq9hbeytCGictv-24">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Jbu84xSq9hbeytCGictv-8" value="" style="points=[[0.25,0.25,0],[0.5,0,0],[0.75,0.25,0],[1,0.5,0],[0.75,0.75,0],[0.5,1,0],[0.25,0.75,0],[0,0.5,0]];shape=mxgraph.bpmn.gateway2;html=1;verticalLabelPosition=bottom;labelBackgroundColor=#ffffff;verticalAlign=top;align=center;perimeter=rhombusPerimeter;outlineConnect=0;outline=none;symbol=none;gwType=parallel;" vertex="1" parent="1">
+          <mxGeometry x="756" y="1160" width="50" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="Jbu84xSq9hbeytCGictv-9" value="инфориация неполная" style="html=1;outlineConnect=0;whiteSpace=wrap;fillColor=#EBEBEB;shape=mxgraph.archimate3.application;appType=event;archiType=rounded" vertex="1" parent="1">
+          <mxGeometry x="-310" y="400" width="150" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="Jbu84xSq9hbeytCGictv-10" value="запросить уточняющую информациюу пользователя" style="html=1;outlineConnect=0;whiteSpace=wrap;fillColor=#AFFFAF;shape=mxgraph.archimate3.application;appType=proc;archiType=rounded;" vertex="1" parent="1">
+          <mxGeometry x="-310" y="520" width="150" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="Jbu84xSq9hbeytCGictv-11" value="система" style="html=1;outlineConnect=0;whiteSpace=wrap;fillColor=#99ffff;shape=mxgraph.archimate3.application;appType=comp;archiType=square;" vertex="1" parent="1">
+          <mxGeometry x="-510" y="517.5" width="150" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Jbu84xSq9hbeytCGictv-12" value="пользователь отправил уточняющие данные" style="html=1;outlineConnect=0;whiteSpace=wrap;fillColor=#EBEBEB;shape=mxgraph.archimate3.application;appType=event;archiType=rounded" vertex="1" parent="1">
+          <mxGeometry x="-310" y="640" width="150" height="85" as="geometry" />
+        </mxCell>
+        <mxCell id="Jbu84xSq9hbeytCGictv-13" value="повторно распознать параметры задачи" style="html=1;outlineConnect=0;whiteSpace=wrap;fillColor=#AFFFAF;shape=mxgraph.archimate3.application;appType=proc;archiType=rounded;" vertex="1" parent="1">
+          <mxGeometry x="-310" y="770" width="150" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="Jbu84xSq9hbeytCGictv-14" value="система" style="html=1;outlineConnect=0;whiteSpace=wrap;fillColor=#99ffff;shape=mxgraph.archimate3.application;appType=comp;archiType=square;" vertex="1" parent="1">
+          <mxGeometry x="-510" y="767.5" width="150" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Jbu84xSq9hbeytCGictv-46" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="Jbu84xSq9hbeytCGictv-15" target="Jbu84xSq9hbeytCGictv-18">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Jbu84xSq9hbeytCGictv-15" value="проверить расписание пользователя и наличие конфликтов" style="html=1;outlineConnect=0;whiteSpace=wrap;fillColor=#AFFFAF;shape=mxgraph.archimate3.application;appType=proc;archiType=rounded;" vertex="1" parent="1">
+          <mxGeometry x="480" y="517.5" width="150" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="Jbu84xSq9hbeytCGictv-16" value="моудль планировщика" style="html=1;outlineConnect=0;whiteSpace=wrap;fillColor=#99ffff;shape=mxgraph.archimate3.application;appType=comp;archiType=square;" vertex="1" parent="1">
+          <mxGeometry x="677" y="515" width="150" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Jbu84xSq9hbeytCGictv-17" value="информация полная" style="html=1;outlineConnect=0;whiteSpace=wrap;fillColor=#EBEBEB;shape=mxgraph.archimate3.application;appType=event;archiType=rounded" vertex="1" parent="1">
+          <mxGeometry x="480" y="400" width="150" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="Jbu84xSq9hbeytCGictv-18" value="" style="points=[[0.25,0.25,0],[0.5,0,0],[0.75,0.25,0],[1,0.5,0],[0.75,0.75,0],[0.5,1,0],[0.25,0.75,0],[0,0.5,0]];shape=mxgraph.bpmn.gateway2;html=1;verticalLabelPosition=bottom;labelBackgroundColor=#ffffff;verticalAlign=top;align=center;perimeter=rhombusPerimeter;outlineConnect=0;outline=none;symbol=none;gwType=exclusive;" vertex="1" parent="1">
+          <mxGeometry x="530" y="680" width="50" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="Jbu84xSq9hbeytCGictv-19" value="обнаружен конфликт" style="html=1;outlineConnect=0;whiteSpace=wrap;fillColor=#EBEBEB;shape=mxgraph.archimate3.application;appType=event;archiType=rounded" vertex="1" parent="1">
+          <mxGeometry x="264" y="790" width="150" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="Jbu84xSq9hbeytCGictv-52" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="Jbu84xSq9hbeytCGictv-20" target="Jbu84xSq9hbeytCGictv-21">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Jbu84xSq9hbeytCGictv-20" value="конфликтов нет" style="html=1;outlineConnect=0;whiteSpace=wrap;fillColor=#EBEBEB;shape=mxgraph.archimate3.application;appType=event;archiType=rounded" vertex="1" parent="1">
+          <mxGeometry x="706" y="790" width="150" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="Jbu84xSq9hbeytCGictv-21" value="добавить задачу в календарь пользователя" style="html=1;outlineConnect=0;whiteSpace=wrap;fillColor=#AFFFAF;shape=mxgraph.archimate3.application;appType=proc;archiType=rounded;" vertex="1" parent="1">
+          <mxGeometry x="706" y="1030" width="150" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="Jbu84xSq9hbeytCGictv-22" value="система" style="html=1;outlineConnect=0;whiteSpace=wrap;fillColor=#99ffff;shape=mxgraph.archimate3.application;appType=comp;archiType=square;" vertex="1" parent="1">
+          <mxGeometry x="900" y="1027.5" width="150" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Jbu84xSq9hbeytCGictv-24" value="задача успешно добавлена" style="html=1;outlineConnect=0;whiteSpace=wrap;fillColor=#EBEBEB;shape=mxgraph.archimate3.application;appType=event;archiType=rounded" vertex="1" parent="1">
+          <mxGeometry x="873" y="1249" width="150" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="Jbu84xSq9hbeytCGictv-25" value="отправить полльзователю подтверждение" style="html=1;outlineConnect=0;whiteSpace=wrap;fillColor=#AFFFAF;shape=mxgraph.archimate3.application;appType=proc;archiType=rounded;" vertex="1" parent="1">
+          <mxGeometry x="873" y="1370" width="150" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="Jbu84xSq9hbeytCGictv-26" value="система" style="html=1;outlineConnect=0;whiteSpace=wrap;fillColor=#99ffff;shape=mxgraph.archimate3.application;appType=comp;archiType=square;" vertex="1" parent="1">
+          <mxGeometry x="1069" y="1367.5" width="150" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Jbu84xSq9hbeytCGictv-27" value="пользователь уведомлен" style="html=1;outlineConnect=0;whiteSpace=wrap;fillColor=#EBEBEB;shape=mxgraph.archimate3.application;appType=event;archiType=rounded" vertex="1" parent="1">
+          <mxGeometry x="873" y="1490" width="150" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="Jbu84xSq9hbeytCGictv-28" value="обновить модуль аналитики и поведения пользователя (время выполнения задач, предпочтения, нагрузка)" style="html=1;outlineConnect=0;whiteSpace=wrap;fillColor=#AFFFAF;shape=mxgraph.archimate3.application;appType=proc;archiType=rounded;" vertex="1" parent="1">
+          <mxGeometry x="533" y="1249" width="177" height="91" as="geometry" />
+        </mxCell>
+        <mxCell id="Jbu84xSq9hbeytCGictv-29" value="аналитический модуль" style="html=1;outlineConnect=0;whiteSpace=wrap;fillColor=#99ffff;shape=mxgraph.archimate3.application;appType=comp;archiType=square;" vertex="1" parent="1">
+          <mxGeometry x="339" y="1254.5" width="150" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Jbu84xSq9hbeytCGictv-30" value="модель данных обновлена" style="html=1;outlineConnect=0;whiteSpace=wrap;fillColor=#EBEBEB;shape=mxgraph.archimate3.application;appType=event;archiType=rounded" vertex="1" parent="1">
+          <mxGeometry x="546.5" y="1390" width="150" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="Jbu84xSq9hbeytCGictv-33" value="сформировать альтернативные временные слоты" style="html=1;outlineConnect=0;whiteSpace=wrap;fillColor=#AFFFAF;shape=mxgraph.archimate3.application;appType=proc;archiType=rounded;" vertex="1" parent="1">
+          <mxGeometry x="264" y="910" width="150" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="Jbu84xSq9hbeytCGictv-34" value="модуль планирования" style="html=1;outlineConnect=0;whiteSpace=wrap;fillColor=#99ffff;shape=mxgraph.archimate3.application;appType=comp;archiType=square;" vertex="1" parent="1">
+          <mxGeometry x="70" y="907.5" width="150" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Jbu84xSq9hbeytCGictv-35" value="пользователь выбирает подходящий слот" style="html=1;outlineConnect=0;whiteSpace=wrap;fillColor=#EBEBEB;shape=mxgraph.archimate3.application;appType=event;archiType=rounded" vertex="1" parent="1">
+          <mxGeometry x="264" y="1030" width="150" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="Jbu84xSq9hbeytCGictv-36" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="Jbu84xSq9hbeytCGictv-3" target="Jbu84xSq9hbeytCGictv-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Jbu84xSq9hbeytCGictv-37" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="Jbu84xSq9hbeytCGictv-1" target="Jbu84xSq9hbeytCGictv-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Jbu84xSq9hbeytCGictv-38" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="Jbu84xSq9hbeytCGictv-7" target="Jbu84xSq9hbeytCGictv-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Jbu84xSq9hbeytCGictv-39" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="Jbu84xSq9hbeytCGictv-7" target="Jbu84xSq9hbeytCGictv-17">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Jbu84xSq9hbeytCGictv-40" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="Jbu84xSq9hbeytCGictv-9" target="Jbu84xSq9hbeytCGictv-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Jbu84xSq9hbeytCGictv-41" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="Jbu84xSq9hbeytCGictv-10" target="Jbu84xSq9hbeytCGictv-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Jbu84xSq9hbeytCGictv-42" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="Jbu84xSq9hbeytCGictv-12" target="Jbu84xSq9hbeytCGictv-13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Jbu84xSq9hbeytCGictv-43" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="Jbu84xSq9hbeytCGictv-13" target="Jbu84xSq9hbeytCGictv-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Jbu84xSq9hbeytCGictv-45" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="Jbu84xSq9hbeytCGictv-17" target="Jbu84xSq9hbeytCGictv-15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Jbu84xSq9hbeytCGictv-47" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="Jbu84xSq9hbeytCGictv-18" target="Jbu84xSq9hbeytCGictv-19">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Jbu84xSq9hbeytCGictv-48" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="Jbu84xSq9hbeytCGictv-18" target="Jbu84xSq9hbeytCGictv-20">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Jbu84xSq9hbeytCGictv-49" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="Jbu84xSq9hbeytCGictv-19" target="Jbu84xSq9hbeytCGictv-33">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Jbu84xSq9hbeytCGictv-50" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="Jbu84xSq9hbeytCGictv-33" target="Jbu84xSq9hbeytCGictv-35">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Jbu84xSq9hbeytCGictv-51" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="Jbu84xSq9hbeytCGictv-35" target="Jbu84xSq9hbeytCGictv-21">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Jbu84xSq9hbeytCGictv-53" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="Jbu84xSq9hbeytCGictv-21" target="Jbu84xSq9hbeytCGictv-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Jbu84xSq9hbeytCGictv-56" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="Jbu84xSq9hbeytCGictv-24" target="Jbu84xSq9hbeytCGictv-25">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Jbu84xSq9hbeytCGictv-57" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="Jbu84xSq9hbeytCGictv-25" target="Jbu84xSq9hbeytCGictv-27">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Jbu84xSq9hbeytCGictv-59" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="Jbu84xSq9hbeytCGictv-28" target="Jbu84xSq9hbeytCGictv-30">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Jbu84xSq9hbeytCGictv-61" value="" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="Jbu84xSq9hbeytCGictv-1" target="Jbu84xSq9hbeytCGictv-5">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="250" y="210" as="sourcePoint" />
+            <mxPoint x="300" y="160" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Jbu84xSq9hbeytCGictv-62" value="" style="endArrow=none;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="Jbu84xSq9hbeytCGictv-11" target="Jbu84xSq9hbeytCGictv-10">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-380" y="610" as="sourcePoint" />
+            <mxPoint x="-330" y="560" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Jbu84xSq9hbeytCGictv-63" value="" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="Jbu84xSq9hbeytCGictv-14" target="Jbu84xSq9hbeytCGictv-13">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-340" y="820" as="sourcePoint" />
+            <mxPoint x="-290" y="770" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Jbu84xSq9hbeytCGictv-64" value="" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="Jbu84xSq9hbeytCGictv-15" target="Jbu84xSq9hbeytCGictv-16">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="670" y="640" as="sourcePoint" />
+            <mxPoint x="720" y="590" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Jbu84xSq9hbeytCGictv-65" value="" style="endArrow=none;html=1;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="Jbu84xSq9hbeytCGictv-33" target="Jbu84xSq9hbeytCGictv-34">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="220" y="950" as="sourcePoint" />
+            <mxPoint x="270" y="900" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Jbu84xSq9hbeytCGictv-66" value="" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="Jbu84xSq9hbeytCGictv-21" target="Jbu84xSq9hbeytCGictv-22">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="890" y="1090" as="sourcePoint" />
+            <mxPoint x="940" y="1040" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Jbu84xSq9hbeytCGictv-67" value="" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="Jbu84xSq9hbeytCGictv-29" target="Jbu84xSq9hbeytCGictv-28">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="490" y="1290" as="sourcePoint" />
+            <mxPoint x="540" y="1240" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Jbu84xSq9hbeytCGictv-68" value="" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="Jbu84xSq9hbeytCGictv-25" target="Jbu84xSq9hbeytCGictv-26">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1050" y="1400" as="sourcePoint" />
+            <mxPoint x="1100" y="1350" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

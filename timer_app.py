@@ -25,7 +25,7 @@ class TimeInputDialog:
         self.top.title("Установить таймер")
         self.top.geometry("300x150")
         self.top.resizable(False, False)
-        self.top.grab_set()
+        self.top.grab_set()  
         self.result = None
 
         Label(self.top, text="Часы:").grid(row=0, column=0, padx=10, pady=5, sticky='e')
@@ -246,12 +246,7 @@ class TimerApp:
         # Обновляем секундомер
         if self.sw_running:
             self.sw_elapsed = time.time() - (self.sw_start_time_offset if hasattr(self, 'sw_start_time_offset') else 0)
-            # Но лучше: используем разность от последней паузы
-            # Однако проще пересчитывать относительно начала сессии
-            # → В нашем случае мы не храним start_time, а просто накапливаем
-            # → Это требует хранения момента запуска — исправим:
-
-        # Исправленный подход: храним момент запуска секундомера
+        # Храним момент запуска секундомера
         #if not hasattr(self, 'sw_session_start'):
             #self.sw_session_start = time.time() - self.sw_elapsed
 
